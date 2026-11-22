@@ -1,0 +1,21 @@
+{
+  "tool": "Bambu Studio 02.08.02.61",
+  "profile": "Bundled A1 / 0.4 mm / Generic PLA / 0.20 mm / 4 walls / 15% infill",
+  "cover": {
+    "sliced": true,
+    "support_used": false,
+    "warnings": [
+      {
+        "msg": "not_support_traditional_timelapse",
+        "level": "2",
+        "error_code": "10018003"
+      },
+      {
+        "msg": "not_support_traditional_timelapse",
+        "level": "3",
+        "error_code": "1000C003"
+      }
+    ]
+  },
+  "bracket": "Byte-identical to previously sliced V9b"
+}

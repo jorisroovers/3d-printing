@@ -1,0 +1,10 @@
+{
+  "scope": "Seated reference vertex/face-centre samples against conservative bracket boxes, excluding screw bore relief",
+  "conflicts": [],
+  "limitations": [
+    "Angled/forward insertion path not validated",
+    "Radar daughterboards omitted from reference",
+    "Cable, connector boot and wall box not included",
+    "Not continuous triangle-solid or physical fit validation"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "design": "V9c: fully filled rounded cover corners; byte-identical V9b bracket",
+  "units": "mm",
+  "assembly_projection_mm": 28.9,
+  "tape_thickness_assumed_mm": 0.8,
+  "pcb_rear_plane_mm": 12.4,
+  "wall_screw_centres_mm": 60,
+  "bracket_cover_intersection_mm3": 0.0,
+  "parts": [
+    {
+      "file": "apollo-r-pro-1-pocket-bracket-v9b-FIT-TEST.stl",
+      "dimensions_mm": [
+        85.0,
+        85.0,
+        26.0
+      ],
+      "bounds_mm": [
+        [
+          -42.5,
+          -42.5,
+          0.0
+        ],
+        [
+          42.5,
+          42.5,
+          26.0
+        ]
+      ],
+      "volume_mm3": 16390.84,
+      "triangles": 1702,
+      "watertight": true,
+      "consistent_winding": true,
+      "solid_components": 1
+    },
+    {
+      "file": "apollo-r-pro-1-pillar-cover-v9c-FIT-TEST.stl",
+      "dimensions_mm": [
+        69.0,
+        77.0,
+        25.9
+      ],
+      "bounds_mm": [
+        [
+          -34.5,
+          -38.5,
+          0.0
+        ],
+        [
+          34.5,
+          38.5,
+          25.9
+        ]
+      ],
+      "volume_mm3": 20569.51,
+      "triangles": 584,
+      "watertight": true,
+      "consistent_winding": true,
+      "solid_components": 1
+    }
+  ],
+  "corner_fill_missing_volumes_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    7.327471962526033e-15
+  ],
+  "bracket_byte_identical_to_v9b": true,
+  "tape_patch_centres_xy_mm": [
+    [
+      -28.6,
+      -32.6
+    ],
+    [
+      -28.6,
+      32.6
+    ],
+    [
+      28.6,
+      -32.6
+    ],
+    [
+      28.6,
+      32.6
+    ]
+  ],
+  "suggested_tape_patch_mm": [
+    6,
+    6
+  ],
+  "limitations": [
+    "Insert PCB slightly forward/angled, then seat back; this path is not physically validated",
+    "Actual screw head must seat below PCB bearing plane",
+    "Bracket front lip may require supports; cover printed face down",
+    "Reference daughterboards and real cable not represented in CSG"
+  ]
+}
