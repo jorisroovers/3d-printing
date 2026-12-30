@@ -1,0 +1,120 @@
+{
+  "units": "mm",
+  "peg_d": 6.6,
+  "peg_len": 12.5,
+  "peg_pitch": 25.4,
+  "peg_ys": [
+    81.19,
+    55.79,
+    30.39
+  ],
+  "dowel_hole": 15.6,
+  "dowel_centres": [
+    [
+      35.0,
+      0.0
+    ],
+    [
+      105.0,
+      0.0
+    ],
+    [
+      143.15,
+      60.79
+    ]
+  ],
+  "rolls": [
+    {
+      "roll_od": 80,
+      "centre": [
+        70.0,
+        32.3
+      ],
+      "board_clearance": 30.0,
+      "retainer_clearance": 30.8,
+      "cannot_roll_out_front": true
+    },
+    {
+      "roll_od": 95,
+      "centre": [
+        70.0,
+        42.6
+      ],
+      "board_clearance": 22.5,
+      "retainer_clearance": 20.2,
+      "cannot_roll_out_front": true
+    },
+    {
+      "roll_od": 110,
+      "centre": [
+        70.0,
+        52.0
+      ],
+      "board_clearance": 15.0,
+      "retainer_clearance": 11.0,
+      "cannot_roll_out_front": true
+    },
+    {
+      "roll_od": 125.0,
+      "centre": [
+        70.0,
+        60.8
+      ],
+      "board_clearance": 7.5,
+      "retainer_clearance": 3.0,
+      "cannot_roll_out_front": true
+    }
+  ],
+  "parts": [
+    {
+      "file": "duct-tape-holder-end-plate-v2.stl",
+      "dimensions_mm": [
+        168.6457,
+        105.1949,
+        12.0
+      ],
+      "bounds_mm": [
+        [
+          -12.5,
+          -14.0,
+          0.0
+        ],
+        [
+          156.1457,
+          91.1949,
+          12.0
+        ]
+      ],
+      "volume_mm3": 72787.26,
+      "triangles": 3530,
+      "watertight": true,
+      "consistent_winding": true,
+      "solid_components": 1
+    },
+    {
+      "file": "duct-tape-holder-fit-coupon-v1.stl",
+      "dimensions_mm": [
+        94.5,
+        50.8,
+        8.0
+      ],
+      "bounds_mm": [
+        [
+          -12.5,
+          0.0,
+          0.0
+        ],
+        [
+          82.0,
+          50.8,
+          8.0
+        ]
+      ],
+      "volume_mm3": 14788.62,
+      "triangles": 2000,
+      "watertight": true,
+      "consistent_winding": true,
+      "solid_components": 1
+    }
+  ]
+}

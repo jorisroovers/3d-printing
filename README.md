@@ -12,3 +12,7 @@ gcode files starting with `set` contain multiple models for easy/faster printing
 
 - [Apollo MSR-2 toilet wall mount](home-automation/apollo-msr2-toilet-wall-mount/)
 - [Apollo R PRO-1 office wall mount](home-automation/apollo-r-pro-1-office-wall-mount/)
+
+## Workshop
+
+- [Duct tape holder for pegboard](workshop/Duct-Tape-Holder/)

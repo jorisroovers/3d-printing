@@ -1,0 +1,22 @@
+{
+  "tool": "Bambu Studio CLI (bundled profiles)",
+  "profile": "A1 0.4 mm / Generic PETG @BBL A1 / 0.20mm Standard / 4 walls / 25% infill / Textured PEI / supports off",
+  "fit_coupon": {
+    "sliced": true,
+    "support_used": false,
+    "layers": 40,
+    "time": "29m",
+    "filament_g": 11.9,
+    "printed": "fit confirmed on the board"
+  },
+  "warnings": [
+    "not_support_traditional_timelapse only"
+  ],
+  "end_plate_v2": {
+    "sliced": true,
+    "support_used": false,
+    "layers": 60,
+    "time": "1h 31m",
+    "filament_g": 43.7
+  }
+}
